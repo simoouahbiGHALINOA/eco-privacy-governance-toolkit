@@ -1,5 +1,7 @@
-# Mario Souto
+# ECO-SYS Privacy Governance Toolkit
 
-![ Mario Souto ](https://github.com/omariosouto.png?size=200)
+**Domain:** Defensive cybersecurity
 
-GitHub profile: https://github.com/omariosouto
+**Project concept:** Support secure development, asset visibility, access controls, policy checks, privacy, and incident readiness.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
